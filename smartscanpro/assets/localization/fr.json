@@ -1,0 +1,88 @@
+{
+  "app_name": "SmartScanPro",
+  "welcome": "Bienvenue",
+  "home": "Accueil",
+  "settings": "Paramètres",
+  "history": "Historique",
+  
+  "qr_scanner": "Scanner QR",
+  "scan_qr_code": "Scanner un QR Code",
+  "scan_result": "Résultat du scan",
+  "no_qr_detected": "Aucun QR code détecté",
+  "scanning": "Scan en cours...",
+  "scan_success": "Scan réussi !",
+  
+  "image_to_pdf": "Image vers PDF",
+  "select_images": "Sélectionner des images",
+  "create_pdf": "Créer PDF",
+  "pdf_created": "PDF créé avec succès",
+  "no_images_selected": "Aucune image sélectionnée",
+  
+  "translation": "Traduction",
+  "translate": "Traduire",
+  "source_language": "Langue source",
+  "target_language": "Langue cible",
+  "enter_text": "Entrez le texte à traduire",
+  "translation_result": "Résultat de la traduction",
+  "french": "Français",
+  "english": "Anglais",
+  "arabic": "Arabe",
+  
+  "theme": "Thème",
+  "light_mode": "Mode clair",
+  "dark_mode": "Mode sombre",
+  "language": "Langue",
+  
+  "sound": "Son",
+  "vibration": "Vibration",
+  "notifications": "Notifications",
+  "enable_sound": "Activer le son",
+  "enable_vibration": "Activer la vibration",
+  "enable_notifications": "Activer les notifications",
+  
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "delete": "Supprimer",
+  "confirm": "Confirmer",
+  "close": "Fermer",
+  "ok": "OK",
+  
+  "error": "Erreur",
+  "success": "Succès",
+  "warning": "Attention",
+  "info": "Information",
+  
+  "camera_permission": "Permission caméra requise",
+  "storage_permission": "Permission stockage requise",
+  "permission_denied": "Permission refusée",
+  "grant_permission": "Accorder la permission",
+  
+  "no_history": "Aucun historique",
+  "clear_history": "Effacer l'historique",
+  "confirm_clear_history": "Voulez-vous vraiment effacer l'historique ?",
+  
+  "app_description": "SmartScanPro est une application complète de scan QR, conversion d'images en PDF et traduction automatique.",
+  "features": "Fonctionnalités",
+  "feature_qr": "Scanner de QR Code rapide et précis",
+  "feature_pdf": "Conversion d'images en PDF",
+  "feature_translation": "Traduction automatique (Fr ↔ En ↔ Ar)",
+  "feature_history": "Historique des scans et PDFs",
+  
+  "get_started": "Commencer",
+  "learn_more": "En savoir plus",
+  
+  "share": "Partager",
+  "copy": "Copier",
+  "copied": "Copié dans le presse-papier",
+  
+  "select_from_gallery": "Sélectionner depuis la galerie",
+  "take_photo": "Prendre une photo",
+  
+  "processing": "Traitement en cours...",
+  "please_wait": "Veuillez patienter",
+  
+  "about": "À propos",
+  "version": "Version",
+  "developer": "Développeur",
+  "contact": "Contact"
+}

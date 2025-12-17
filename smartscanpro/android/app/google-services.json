@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "501830623512",
+    "project_id": "smartscanpro-69f5b",
+    "storage_bucket": "smartscanpro-69f5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:501830623512:android:913b6808469b09481ffe6d",
+        "android_client_info": {
+          "package_name": "com.example.smartscanpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKe9RuKyQcORtuaEgYDlsvITGq7mkUlpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
